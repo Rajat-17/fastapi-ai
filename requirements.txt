@@ -1,0 +1,36 @@
+# FASTAPI CORE
+fastapi[standard]
+uvicorn[standard]
+
+# DATA VALIDATION AND SETTINGS
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+
+# DATABASE - SQL
+sqlalchemy
+alembic
+
+# ASYNC HTTP CLIENT
+httpx
+
+# LANGCHAIN CORE
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# LLM - OLLAMA
+langchain-ollama
+
+# VECTOR DATABASE - FAISS
+faiss-cpu
+
+# DOCUMENT INGESTION
+pypdf
+python-docx
+
+# CODE QUALITY
+ruff
+mypy
